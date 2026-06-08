@@ -1,0 +1,15 @@
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.AssemblyInfoInputs.cache
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.AssemblyInfo.cs
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.csproj.CoreCompileInputs.cache
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.sourcelink.json
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\bin\Debug\net10.0\exercicio3.exe
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\bin\Debug\net10.0\exercicio3.deps.json
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\bin\Debug\net10.0\exercicio3.runtimeconfig.json
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\bin\Debug\net10.0\exercicio3.dll
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\bin\Debug\net10.0\exercicio3.pdb
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.dll
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\refint\exercicio3.dll
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.pdb
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\exercicio3.genruntimeconfig.cache
+C:\Users\buran\OneDrive\Área de Trabalho\ED\exercicio3\obj\Debug\net10.0\ref\exercicio3.dll
